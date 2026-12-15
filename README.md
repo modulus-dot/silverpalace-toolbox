@@ -1,72 +1,76 @@
-# 白银之城工具箱 · SilverPalaceToolbox
+# 白银之城画面工具箱
 
-一个为《白银之城》准备的画面增强工具箱。它可以帮助你快速安装和管理 ReShade 滤镜、DLSS 5 效果，并通过预设一键切换不同的画面风格。
+<p align="center">
+  <img src="docs/images/screenshot-1.png" alt="白银之城画面工具箱首页" width="900">
+</p>
 
-![白银之城工具箱图标](resources/icon.png)
+<p align="center"><strong>Silver Palace Graphics Toolbox</strong></p>
 
-## 它能做什么
+面向《白银之城》的画面增强工具箱。它把 ReShade 滤镜、DLSS 5 效果和画面预设集中到一个界面中，帮助你更快完成安装、对比和切换。
+
+## 核心功能
 
 ### 快捷添加 ReShade 滤镜
 
-工具箱内置多组常用 ReShade 滤镜与纹理资源。你可以通过工具箱快速添加滤镜，减少手动复制文件、查找目录和配置路径的步骤。
+在工具箱中浏览滤镜效果，选择喜欢的画面风格后即可应用。工具箱会集中管理相关滤镜和纹理资源，减少手动寻找文件和复制配置的步骤。
 
-### 添加 DLSS 5 效果
+<p align="center">
+  <img src="docs/images/screenshot-2.png" alt="ReShade 滤镜预览与对比" width="900">
+</p>
 
-工具箱提供 DLSS 5 相关效果预览与资源。启用后可以尝试更清晰、更有层次的画面表现，适合希望改善游戏观感的玩家。
+滤镜页面支持原图、滤镜和 DLSS 5 效果的组合对比，可以先预览，再决定是否应用。
 
-### 应用不同预设
+### DLSS 5 与帧生成效果
 
-工具箱内置多种画面预设，可以根据喜好快速切换。不同预设会组合不同的滤镜参数，适合明亮、清晰、柔和、电影感等不同风格。
+工具箱提供 DLSS 5 相关功能入口，并在预览中标注支持 DLSS 5 的效果。你可以根据硬件和偏好选择合适的增强组合。
 
-## 预设效果预览
+<p align="center">
+  <img src="docs/images/screenshot-4.png" alt="DLSS 5 与帧生成入口" width="900">
+</p>
 
-### Bright Anime
+### 预设管理与一键切换
 
-![Bright Anime 预设](modules/reshade-filters/files/Previews/Bright%20Anime.webp)
+工具箱内置多种预设，覆盖写实、清晰、动漫、柔和、电影感和光影增强等方向。选择预设后即可应用整套滤镜组合，也可以随时恢复原图效果。
 
-### Dark Gloss
+<p align="center">
+  <img src="docs/images/screenshot-3.png" alt="预设画廊与预设应用" width="900">
+</p>
 
-![Dark Gloss 预设](modules/reshade-filters/files/Previews/Dark%20Gloss.webp)
+预设画廊会展示适用场景、性能开销和预览层，方便在应用前比较不同方案。
 
-### Hazy Blur
+## 更多效果预览
 
-![Hazy Blur 预设](modules/reshade-filters/files/Previews/Hazy%20Blur.webp)
+<p align="center">
+  <img src="docs/images/screenshot-5.png" alt="写实预设与多种画面风格" width="900">
+</p>
 
-### Realistic
+<p align="center">
+  <img src="docs/images/screenshot-6.png" alt="滤镜分类与 DLSS 5 效果" width="900">
+</p>
 
-![Realistic 预设](modules/reshade-filters/files/Previews/Realistic.webp)
+## 使用流程
 
-仓库中的 `.dlss5.webp` 预览图对应 DLSS 5 效果版本，可以与普通预览图进行对照。
+1. 运行 `SilverPalaceToolbox.exe`。
+2. 设置《白银之城》的游戏路径。
+3. 在“画面滤镜”中浏览和对比 ReShade 效果。
+4. 在“预设管理”中选择喜欢的预设。
+5. 根据需要启用 DLSS 5 与帧生成效果。
+6. 应用设置后启动游戏，查看实际效果。
 
-## 使用方式
+更换风格时，可以直接选择其他预设。想回到原始画面时，使用恢复原图功能即可。
 
-1. 下载或解压完整仓库。
-2. 运行 `SilverPalaceToolbox.exe`。
-3. 选择需要安装的 ReShade 滤镜或 DLSS 5 效果。
-4. 根据自己的喜好选择一个预设并应用。
-5. 启动《白银之城》，查看画面效果。
+## 目录说明
 
-如果想更换风格，可以回到工具箱重新选择其他预设。建议每次只启用自己需要的效果，方便比较不同预设的画面表现。
-
-## 内容说明
-
-- `modules/reshade-filters/` 包含 ReShade 滤镜、纹理、预设和效果预览
-- `modules/reshade-filters/files/Presets/` 包含可应用的画面预设
-- `modules/reshade-filters/files/Previews/` 包含普通效果和 DLSS 5 效果预览
-- `resources/` 包含工具箱运行所需的模块和资源
-- `locales/` 包含中文和英文语言资源
+- `modules/reshade-filters/` 存放 ReShade 滤镜、纹理、预设和预览素材
+- `modules/reshade-filters/files/Presets/` 存放可应用的画面预设
+- `modules/reshade-filters/files/Previews/` 存放效果预览图
+- `docs/images/` 存放 README 使用的工具箱截图
+- `locales/` 存放中文和英文语言资源
 
 ## 注意事项
 
-- 使用前请备份游戏文件和个人设置。
-- 不同硬件、分辨率和游戏设置下，实际效果可能有所不同。
-- 画面增强效果可能影响性能，请根据电脑配置选择合适的预设。
+- 使用前建议备份游戏文件和个人设置。
+- 实际效果会受到显卡、分辨率、游戏画质设置和显示器的影响。
+- 部分滤镜和 DLSS 5 效果可能带来额外性能开销。
 - 本仓库不包含运行日志。
 - 第三方组件请参考仓库中的许可证文件。
-
-## 适合谁使用
-
-- 想快速安装 ReShade 滤镜的玩家
-- 想尝试 DLSS 5 画面效果的玩家
-- 想在多种画面风格之间快速切换的玩家
-- 不想手动整理滤镜、纹理和预设文件的玩家
