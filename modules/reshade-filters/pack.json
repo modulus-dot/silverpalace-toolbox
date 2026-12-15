@@ -1,0 +1,923 @@
+{
+    "schemaVersion": 1,
+    "id": "reshade-filters",
+    "version": "1.0.4",
+    "edition": "presets",
+    "files": [
+        {
+            "name": "Presets/More Depth.ini",
+            "sha256": "de025ecf0be5b5edb1b35fc595f5b4a301ad4ae4d942851f7e77b9d17845b4e3",
+            "size": 52005
+        },
+        {
+            "name": "Presets/Sharpened.ini",
+            "sha256": "6d99a32a97b5e1ce23ad893ae83aa87986a148be25090ea2e73ca710e1693ed0",
+            "size": 8171
+        },
+        {
+            "name": "Presets/MMD Style.ini",
+            "sha256": "bc95f83c1737100bc58de91f75b8b1d8820d4fd571457aa76daa6c577e59cc65",
+            "size": 34964
+        },
+        {
+            "name": "Presets/Background Blur.ini",
+            "sha256": "154e5f9902ce6103958ad1f602c32387881a8bd74a5344844e45309bd71bf7e2",
+            "size": 3903
+        },
+        {
+            "name": "Presets/Hazy Blur.ini",
+            "sha256": "24f97884ed330a4c297b6817df6fcdad7f9026e8348b78f3eb1d3c2e9aa03873",
+            "size": 4923
+        },
+        {
+            "name": "Presets/Warm Gold Gloss.ini",
+            "sha256": "91fa8145a45340a1e4c796953cbebe3e0e9b99718898326672c26323c5df06d4",
+            "size": 39917
+        },
+        {
+            "name": "Presets/Bright Anime.ini",
+            "sha256": "5794b474a06375514ed2d37c3f97383bf6e8134b186d995e437f945c454b7123",
+            "size": 33727
+        },
+        {
+            "name": "Presets/Dark Gloss.ini",
+            "sha256": "edc8af5054a251a16492bfff55500d4bc036cc3876c0e98adc2532c9faa23dc1",
+            "size": 61054
+        },
+        {
+            "name": "Presets/Warm Pink.ini",
+            "sha256": "dad02bc6894b5ff5a966985dafff4612a7aeff4325e21fb74f1e0d4f8e18ea22",
+            "size": 39222
+        },
+        {
+            "name": "Presets/Natural Brighten.ini",
+            "sha256": "b2870e83a3f9b54aca87d0fcd926e1d3ad3e44a0ae3e654a6abb9404f33fcc74",
+            "size": 160408
+        },
+        {
+            "name": "Presets/Warm Heavy Shadows.ini",
+            "sha256": "4d41a4f5f95be77eaf375ae80cefc81a02039a30391f301767b8100bb2217a97",
+            "size": 64559
+        },
+        {
+            "name": "Presets/Widescreen Film.ini",
+            "sha256": "8dc748fe8e59b0cc3b4ae1b0359b8ef4ba24a8f450b920611dbeb17678f71816",
+            "size": 32763
+        },
+        {
+            "name": "Shaders/AdaptiveSharpen.fx",
+            "sha256": "fd492a91551b3f40045ce65ea04f86d1632832b8fd8ea077e73606ffec396808",
+            "size": 15949
+        },
+        {
+            "name": "Shaders/AmbientLight.fx",
+            "sha256": "43d9068d9594bdfb9e81ef8127fd5126925db90e7439cbdb6f42f7c6fc4d6899",
+            "size": 17410
+        },
+        {
+            "name": "Shaders/Anagrama/blur.fx",
+            "sha256": "50545672a4c55d466a5d19b9dbd9c6834257f884b629af039e8a2a90841ac87c",
+            "size": 7410
+        },
+        {
+            "name": "Shaders/Anagrama/sampling.fxh",
+            "sha256": "952af8d0645679f7ef823c9c1092e9eb6abab8afe54dad07b7a20de85d9b6b1f",
+            "size": 1651
+        },
+        {
+            "name": "Shaders/AstrayFX/BloomingHDR.fx",
+            "sha256": "048398e39ee9ae8ccd36890a26d22977ee1575d46cfaec654ea18fd3218da939",
+            "size": 33730
+        },
+        {
+            "name": "Shaders/AstrayFX/Clarity.fx",
+            "sha256": "4a7903d5ee47c744dfc0124d25ba89d050c65f92f681cc90d5e2248de7a11623",
+            "size": 20714
+        },
+        {
+            "name": "Shaders/Barbatos/Barbatos_SSR.fx",
+            "sha256": "ffbab580cc72f7850daa51737d4ac6c910189255dce6571de414828675947c17",
+            "size": 33077
+        },
+        {
+            "name": "Shaders/Barbatos/NeoSSAO.fx",
+            "sha256": "bb4cbf25bda1a66b9e96f4bd2eb55cd7f5ac2fbfc0caa2aaaab82230ab1221ce",
+            "size": 18906
+        },
+        {
+            "name": "Shaders/Barbatos/SSAO.fx",
+            "sha256": "2564d4c9b38b75c8e64b816eb51af66383d996dbff3328bd07517eb0fa28528e",
+            "size": 8498
+        },
+        {
+            "name": "Shaders/Barbatos/UFakeHDR.fx",
+            "sha256": "4f9804155991d28b958974015df006043d7c71f5ba9787816049155aea567b39",
+            "size": 4034
+        },
+        {
+            "name": "Shaders/Barbatos/XeGTAO.fx",
+            "sha256": "0f4fa4e75b4a1492958efe1dafed10f99540c4cd6a872e782837b2ef080211f3",
+            "size": 43401
+        },
+        {
+            "name": "Shaders/Blending.fxh",
+            "sha256": "1eab08b853014fd6aaaae6783c5052de2ec2a74792c149635e4ed44a58660ba3",
+            "size": 18872
+        },
+        {
+            "name": "Shaders/CAS.fx",
+            "sha256": "91b98e9d3335cb8f21159ef4b55aed43e2b5c56a1fadede54d348408e41b357a",
+            "size": 6979
+        },
+        {
+            "name": "Shaders/CorgiFX/StageDepthPlus with depth buffer modification/ReShade.fxh",
+            "sha256": "324f10f41aa8ff6dcb09ac731a5ec4bebd2e28966138661f5dd1b44edc523dde",
+            "size": 8589
+        },
+        {
+            "name": "Shaders/CorgiFX/StageDepthPlus with depth buffer modification/StageDepthPlusMap.fxh",
+            "sha256": "19bc0cd0336cce72f3e8d3c774b3e7e439f45660d7b7aa5f2109aec42d9ef947",
+            "size": 888
+        },
+        {
+            "name": "Shaders/Curves.fx",
+            "sha256": "ea16dc81dac6df27bf57c36c54fd098eab75d441ba601939cf4a22142aaab46d",
+            "size": 6310
+        },
+        {
+            "name": "Shaders/Daltonize.fx",
+            "sha256": "ab6006e886db0f1fdb9845b892debe774eda9ec498182373aa6ade601d258d3f",
+            "size": 2556
+        },
+        {
+            "name": "Shaders/Deband.fx",
+            "sha256": "8959ca995090bc89762cc0bf4ba3bb1ffcffdf143e9e0ddaf84f0e004b53dd29",
+            "size": 9551
+        },
+        {
+            "name": "Shaders/FXAA.fx",
+            "sha256": "008cdaf50c665ac762a4c4c5dc2e8aa28eb565da034fe66056c090ed6c75aa73",
+            "size": 3283
+        },
+        {
+            "name": "Shaders/FXAA.fxh",
+            "sha256": "26435f77adef392fd751ed6a648a05d375c57ac88d00bbad19653c75ac9c36fa",
+            "size": 85880
+        },
+        {
+            "name": "Shaders/FXShaders/ArcaneBloom.fx",
+            "sha256": "ff50c72030922b213eb8fb003aac7de6991ae897a7245816c49dc587c1d301d4",
+            "size": 13363
+        },
+        {
+            "name": "Shaders/FXShaders/ArcaneBloom.fxh",
+            "sha256": "8e044eaa5f544c304612bafbd887b3b0f6bc263fc858808932a7fe72c3173c8b",
+            "size": 3567
+        },
+        {
+            "name": "Shaders/FXShaders/FXShaders/API.fxh",
+            "sha256": "ac9e7a338e442525770027ebcc1dff8bff927676a505e39b92ca1a984af01d06",
+            "size": 414
+        },
+        {
+            "name": "Shaders/FXShaders/FXShaders/Blending.fxh",
+            "sha256": "104a7d9e685171d7b36d8ecc1958ea785885cd7f50a143887c46091a91a36f4c",
+            "size": 1755
+        },
+        {
+            "name": "Shaders/FXShaders/FXShaders/Canvas.fxh",
+            "sha256": "926b3faf59cc0fc409bdbc4df87a87eab4e00a0ce2692fbe05f9a318cedda86a",
+            "size": 1246
+        },
+        {
+            "name": "Shaders/FXShaders/FXShaders/Common.fxh",
+            "sha256": "7c2a8920fe9ed46c8db54a1a19fad372a0313ae552dc95487c11a27f7aba5f77",
+            "size": 7813
+        },
+        {
+            "name": "Shaders/FXShaders/FXShaders/Convolution.fxh",
+            "sha256": "86e31be024a51ba195bfb818f844ad323e2d410e9a8a5460f7daaa7bc1643f51",
+            "size": 4886
+        },
+        {
+            "name": "Shaders/FXShaders/FXShaders/Math.fxh",
+            "sha256": "163467f306363e63f7d8a4c4a04e40c5a4a5f82d0015f351d009123fd3b8310e",
+            "size": 3586
+        },
+        {
+            "name": "Shaders/FXShaders/FXShaders/Tonemap.fxh",
+            "sha256": "5f3933c2ff0061c00cd1a83e4db32ea0ef496fe4ea6d9e1d4acf5cd23d83d54c",
+            "size": 5613
+        },
+        {
+            "name": "Shaders/FXShaders/MagicHDR.fx",
+            "sha256": "cdd76b7e47bf84fbc3a40bf5ee486a770e28b603bbf342aabd492b1c070bd91c",
+            "size": 16667
+        },
+        {
+            "name": "Shaders/FakeHDR.fx",
+            "sha256": "7cf99f4f58fe5437c7dceccdfbc9bd92d22e666128c76dad07f183a3aa18ca4e",
+            "size": 2874
+        },
+        {
+            "name": "Shaders/Fubax/Letterbox.fx",
+            "sha256": "d64c72a93a8f8e325fc636e1ba5f24a9af7f0871543d40297a1aa7b49edd0bb2",
+            "size": 2023
+        },
+        {
+            "name": "Shaders/GShade-Shaders/Clarity2.fx",
+            "sha256": "7b9e1f4920befe998061f8445599a4fbdaf8cc27506933d2a5c17b2dea0b9b2d",
+            "size": 23199
+        },
+        {
+            "name": "Shaders/GShade-Shaders/FastSharpen.fx",
+            "sha256": "79843a0e032434c8d8081267a76ccf2a20148ebd2c38a222bee2f674d6be9e80",
+            "size": 2556
+        },
+        {
+            "name": "Shaders/GShade-Shaders/GAUSSIAN.fx",
+            "sha256": "3bd4caabc512a65531849f1c8d5f08403a244d54d407a2f5000193e674fd15ff",
+            "size": 11089
+        },
+        {
+            "name": "Shaders/GShade-Shaders/SmartDeNoise.fx",
+            "sha256": "5894d3a7e89a32dd54271d50e745deb312c5f4b01435e655bf3a7f3a05c0d3df",
+            "size": 6824
+        },
+        {
+            "name": "Shaders/GaussianBlur.fx",
+            "sha256": "b45a82eb9de6104ca3e982d031e05614a629740827119ca6eae58018588b50cb",
+            "size": 8622
+        },
+        {
+            "name": "Shaders/HSLShift.fx",
+            "sha256": "98db1ab3372230d65c55e5e64d5e6689705a92537b879efeb15cb01e70279f6d",
+            "size": 7196
+        },
+        {
+            "name": "Shaders/Insane-Shaders/ContrastStretch.fx",
+            "sha256": "f1e8e42b918798c01f31c85149562343761cb70491f09be3b32c5b85cf754a18",
+            "size": 16874
+        },
+        {
+            "name": "Shaders/LUT.fx",
+            "sha256": "e3179c023a599d1ebe0c73fa00084a64d0be66f4e5b43a45c1bb25c3c9df0363",
+            "size": 2714
+        },
+        {
+            "name": "Shaders/Levels.fx",
+            "sha256": "e1779e8ec2b3938fff787f30d3f05a31136980a4d3048ea300d16f44d5ec0134",
+            "size": 2906
+        },
+        {
+            "name": "Shaders/NeoSSAO.fx",
+            "sha256": "0ab988a0827614134400c111c5a290a7ae800e2379a76b5f98b4caeec7bbcba7",
+            "size": 13916
+        },
+        {
+            "name": "Shaders/OtisFX/AdaptiveFog.fx",
+            "sha256": "1bdbbee8b75329d2c65f817e7cfd8e5caca1d81a151f3230b854565a099c25aa",
+            "size": 4559
+        },
+        {
+            "name": "Shaders/PD80/PD80_00_Base_Effects.fxh",
+            "sha256": "e27cafdf9d96a6c7194e3954d3e529f32d203e5e2150d895a920841936cd59c1",
+            "size": 1450
+        },
+        {
+            "name": "Shaders/PD80/PD80_00_Blend_Modes.fxh",
+            "sha256": "abe8aee121bcd857d4b6a806888b83dda88db9ac73e8d78af403e5933cb9ffe0",
+            "size": 5899
+        },
+        {
+            "name": "Shaders/PD80/PD80_00_Color_Spaces.fxh",
+            "sha256": "de57915bb9c3bb1afda523bc6e2f05f0173fa90a1084a5915d047d5d250803bb",
+            "size": 5995
+        },
+        {
+            "name": "Shaders/PD80/PD80_00_Noise_Samplers.fxh",
+            "sha256": "5e91544a44e58d6a9f22434acfefd24f393a7e22cd902591267b0ef2b6b5fa4e",
+            "size": 1625
+        },
+        {
+            "name": "Shaders/PD80/PD80_01B_RT_Correct_Color.fx",
+            "sha256": "89dac077af074790a26d295b5e8b0c048eeb90973ee2afed307e00c7b59137b0",
+            "size": 22324
+        },
+        {
+            "name": "Shaders/PD80/PD80_04_Color_Temperature.fx",
+            "sha256": "c24240294ec3c343865a274622ebbcdfdda033c94f595f2b154c604354e4ac89",
+            "size": 3708
+        },
+        {
+            "name": "Shaders/PD80/PD80_04_Contrast_Brightness_Saturation.fx",
+            "sha256": "4388c13a8c83027ec3e57bf176e042d76f8e576c72ae690d2856cf1ed6a55a75",
+            "size": 13987
+        },
+        {
+            "name": "Shaders/Pumbo/AdvancedAutoHDR.fx",
+            "sha256": "f894b89fd469e5dd02ec9af35ce154619ee44c7411cf20b619e49e6a4db8288e",
+            "size": 25079
+        },
+        {
+            "name": "Shaders/Pumbo/Color.fxh",
+            "sha256": "3e0331f4b1348efb590c5fc3652a34282a8d1f5653e39d6acb99b6e1e8af44dd",
+            "size": 15250
+        },
+        {
+            "name": "Shaders/Quark/QuarkCommon.fxh",
+            "sha256": "f92e4ddfb8a051057568c8934de5777f43170a3e8b21317428d316facd6f8184",
+            "size": 7935
+        },
+        {
+            "name": "Shaders/Quark/Quark_Fast_GI.fx",
+            "sha256": "db9f46bdd8bb41f77971d5dff8e0dcbf85f92c6528614d17d8ee9ae248e7915e",
+            "size": 18096
+        },
+        {
+            "name": "Shaders/RSRetroArch/ChromaticitySimplified.fx",
+            "sha256": "53d1c67eec99a2297305a3fdf7dee306b1a4a71b99cc181419c3a084c4342fae",
+            "size": 7060
+        },
+        {
+            "name": "Shaders/ReShade.fxh",
+            "sha256": "6dabfbbaf968c3871905d2ea17f96572ff7b1cec01310b5d0e5252b66b30174f",
+            "size": 4250
+        },
+        {
+            "name": "Shaders/ReShadeUI.fxh",
+            "sha256": "78adf672df47460297eb9fe6dd238d2aafa24510b52b84feb1a745dff70eb901",
+            "size": 9930
+        },
+        {
+            "name": "Shaders/SMAA.fx",
+            "sha256": "8fc7a50a5be19bedc75f30386dc1481547dbe292e6278d469330c2c62a3f64ab",
+            "size": 9480
+        },
+        {
+            "name": "Shaders/SMAA.fxh",
+            "sha256": "ee18b0f376585338cdb477a0900757cebac86d3c476ef99955348b55818c8310",
+            "size": 57679
+        },
+        {
+            "name": "Shaders/SSAO.fx",
+            "sha256": "e00bb8f18955f9a73fa67f9ffddab894156fa396e3365bdd09369e7640c8c1e8",
+            "size": 45785
+        },
+        {
+            "name": "Shaders/SweetFX/Curves.fx",
+            "sha256": "8368029d2254856505abf7dd789342024465403da49434dd776c6d1af4079a98",
+            "size": 6274
+        },
+        {
+            "name": "Shaders/SweetFX/FXAA.fx",
+            "sha256": "d16f9d987d4a556b89ff4ddc11b158bc2ded5b18b72778841225b2df45875380",
+            "size": 3316
+        },
+        {
+            "name": "Shaders/SweetFX/FXAA.fxh",
+            "sha256": "26435f77adef392fd751ed6a648a05d375c57ac88d00bbad19653c75ac9c36fa",
+            "size": 85880
+        },
+        {
+            "name": "Shaders/SweetFX/FakeHDR.fx",
+            "sha256": "f6ca5ed2c4f0698695cca7fc0a2b917e1934b6cb34064a0bc7aa098051727cf9",
+            "size": 2879
+        },
+        {
+            "name": "Shaders/SweetFX/Levels.fx",
+            "sha256": "c603d3ea12d6d5710f2246bb7dd446d19e561154656f1fa8d579ca7fbbeef70e",
+            "size": 2976
+        },
+        {
+            "name": "Shaders/SweetFX/SMAA.fx",
+            "sha256": "8fc7a50a5be19bedc75f30386dc1481547dbe292e6278d469330c2c62a3f64ab",
+            "size": 9480
+        },
+        {
+            "name": "Shaders/SweetFX/SMAA.fxh",
+            "sha256": "ee18b0f376585338cdb477a0900757cebac86d3c476ef99955348b55818c8310",
+            "size": 57679
+        },
+        {
+            "name": "Shaders/TFAA.fx",
+            "sha256": "cfc6d5082165662c8a9572fbcdf214c3496e276dafee508c912c731472cf1dc6",
+            "size": 19792
+        },
+        {
+            "name": "Shaders/UFakeHDR.fx",
+            "sha256": "6f80bd3ed84ec28a87f4e6d811f1a20a72a96f9529719b87dcfc03635290498b",
+            "size": 4827
+        },
+        {
+            "name": "Shaders/UIMask.fx",
+            "sha256": "6d4956102ec8813ed6229b6f3124c4be289d154135b79eea4c28994888c3e9e3",
+            "size": 8169
+        },
+        {
+            "name": "Shaders/XeGTAO.fx",
+            "sha256": "fe9900aeeaf5d2cc90960ee87f4b723fdde764807410fb97f18510b84d91e84a",
+            "size": 44013
+        },
+        {
+            "name": "Shaders/iMMERSE/MartysMods/mmx_bxdf.fxh",
+            "sha256": "602ae5408b455720a568b7bf154cbb8b8d3209a66e11ca096536ea4f8edf15ff",
+            "size": 9123
+        },
+        {
+            "name": "Shaders/iMMERSE/MartysMods/mmx_camera.fxh",
+            "sha256": "1edf18c6ccc1b1ec35c14a07365ae67440e2c7e4f07a96ef360c42b13d0156af",
+            "size": 2685
+        },
+        {
+            "name": "Shaders/iMMERSE/MartysMods/mmx_colorspaces.fxh",
+            "sha256": "db3d0fe9c12a852b54e8d1e0237c2a3f9b58adfb6bccff536aba8dab41787589",
+            "size": 5873
+        },
+        {
+            "name": "Shaders/iMMERSE/MartysMods/mmx_debug.fxh",
+            "sha256": "0b34ced9f9e3553281932a356fa275e325036e7840cf889e5cb0ecf99037a972",
+            "size": 1607
+        },
+        {
+            "name": "Shaders/iMMERSE/MartysMods/mmx_deferred.fxh",
+            "sha256": "b980347259d6852a4450fe532124a6d926e82832c0b40f44e58b955a9328f2f0",
+            "size": 2246
+        },
+        {
+            "name": "Shaders/iMMERSE/MartysMods/mmx_depth.fxh",
+            "sha256": "afd732cd32809ca9376c87655ac39ae56f939ef38d08fdfd58c909bd1a2ca840",
+            "size": 4294
+        },
+        {
+            "name": "Shaders/iMMERSE/MartysMods/mmx_global.fxh",
+            "sha256": "4790b75fe7a6da0452d230f3277df486cba9be36309822b8d490dad022f3b2e7",
+            "size": 6563
+        },
+        {
+            "name": "Shaders/iMMERSE/MartysMods/mmx_harmonics.fxh",
+            "sha256": "919e8877d57e403e584a98f66ccdfe51f7265136e125fc6a21f46c84bcac5a5a",
+            "size": 2817
+        },
+        {
+            "name": "Shaders/iMMERSE/MartysMods/mmx_hash.fxh",
+            "sha256": "09ef8ffdb53c709a0da63425a60f3a007269ff2f748bf12b610b6ce50adb02e8",
+            "size": 2423
+        },
+        {
+            "name": "Shaders/iMMERSE/MartysMods/mmx_math.fxh",
+            "sha256": "6bc7a5132cfd7af744162bcfff4c4381941f6e60a8e3a601f9633042c12b1b20",
+            "size": 10260
+        },
+        {
+            "name": "Shaders/iMMERSE/MartysMods/mmx_qmc.fxh",
+            "sha256": "cd4a61e069d7c4f38adf53561be3b74f14a5223742570b846e0e7b6a45ebd3c7",
+            "size": 6565
+        },
+        {
+            "name": "Shaders/iMMERSE/MartysMods/mmx_sfc.fxh",
+            "sha256": "dc891d1949ad3d0490f9cc4ca0052ab882b6c7d9615521de16a52c8e016c8491",
+            "size": 3737
+        },
+        {
+            "name": "Shaders/iMMERSE/MartysMods/mmx_texture.fxh",
+            "sha256": "3d30e50b86eecba1bb1aff1c2bcba7b2b28dbe5dba67f727a4edd175bb2d777b",
+            "size": 5433
+        },
+        {
+            "name": "Shaders/iMMERSE/MartysMods_EXPOSUREFUSION.fx",
+            "sha256": "62f5381974f6f1e81444d9c1b685f8fc15426ce50bf3e1fd1fe930506e420d0d",
+            "size": 19701
+        },
+        {
+            "name": "Shaders/iMMERSE/MartysMods_LAUNCHPAD.fx",
+            "sha256": "3f15588cc200421bfefa0e7932e7b6a4ba925f8380e97c46c605865c53c2f4ad",
+            "size": 62091
+        },
+        {
+            "name": "Shaders/iMMERSE/MartysMods_MXAO.fx",
+            "sha256": "a7efdb437cefcaaa3abf4489385abc12f35f0c3091d3fca92f063c2bc60074ef",
+            "size": 34132
+        },
+        {
+            "name": "Shaders/iMMERSE/MartysMods_REGRADE+.fx",
+            "sha256": "cf5151edf512b313b804c363918749ca010d2d1f3717aa1096cc004013c74dca",
+            "size": 37734
+        },
+        {
+            "name": "Shaders/iMMERSE/MartysMods_REGRADE.fx",
+            "sha256": "9db9321f1f8ed2519b302140d1f5180ea295c5254d5147bdff516d89d1b647ce",
+            "size": 52286
+        },
+        {
+            "name": "Shaders/iMMERSE/MartysMods_RELIGHT.fx",
+            "sha256": "01ac63b0f1c9f42eff5a16ec7578165d00ec97d3033863d5d726f30dffdc35b7",
+            "size": 70756
+        },
+        {
+            "name": "Shaders/iMMERSE/MartysMods_RTGI.fx",
+            "sha256": "2888a62a55b0fb37159df72141f23a1e4e5cbbe257033e5e19da6f42bd2d24bf",
+            "size": 87131
+        },
+        {
+            "name": "Shaders/iMMERSE/MartysMods_RTGI_SPECULAR.fx",
+            "sha256": "bad3f7fed926102b393b2137b366cf8cbe95f8f084ea1d578e12b341e53403a5",
+            "size": 54633
+        },
+        {
+            "name": "Shaders/iMMERSE/MartysMods_SHARPEN.fx",
+            "sha256": "3dcf773b26c7eb50ebb0352f9c9760cda34461c02cec2cd530c53c04af0b35a4",
+            "size": 9293
+        },
+        {
+            "name": "Shaders/iMMERSE/MartysMods_SMAA.fx",
+            "sha256": "16549f5ef297755b6554824cd9ab9879a70815eb82dc83999d29c800457db004",
+            "size": 42952
+        },
+        {
+            "name": "Shaders/qUINT/qUINT_bloom.fx",
+            "sha256": "8973665f7db55018bc1c0585bc1aa569c25c916e2012be255835c200cb102d8e",
+            "size": 15802
+        },
+        {
+            "name": "Shaders/qUINT/qUINT_common.fxh",
+            "sha256": "30cf03a1869e33e9b92f09f79ac9217c001472d014ab91ef3e87e0d41e3f55ec",
+            "size": 7053
+        },
+        {
+            "name": "Shaders/qUINT/qUINT_dof.fx",
+            "sha256": "460e52412b70b96bfe2adf6ad058733b2504fa450cf2a3f2db391611642dd7a1",
+            "size": 25663
+        },
+        {
+            "name": "Shaders/qUINT/qUINT_lightroom.fx",
+            "sha256": "99a0d6ffadca4ab8af74415580a1810dc9d28031ddac942936137ea2c114c53c",
+            "size": 31564
+        },
+        {
+            "name": "Shaders/qUINT/qUINT_mxao.fx",
+            "sha256": "fdd84443706a92753ac255d9912ceb5f8e03a4bba88ddfb06a85b5654a9590e1",
+            "size": 26449
+        },
+        {
+            "name": "Textures/Anagrama/blue_noise.dds",
+            "sha256": "2ae8479383b4f90d837c8cc14b7f6732268a3757bc6d1a6034538fb3725aa904",
+            "size": 262272
+        },
+        {
+            "name": "Textures/ArcaneBloom_Dirt.png",
+            "sha256": "97a1ea1d13d328fbed460391fe7f5b5a7b06215be0e301d0864de6b361b4288e",
+            "size": 733980
+        },
+        {
+            "name": "Textures/AreaLUT.png",
+            "sha256": "bcf4821f8fadd80b591b3b0e953790740e08246873d9f995558aea4c5b60064f",
+            "size": 40836
+        },
+        {
+            "name": "Textures/AreaTex.png",
+            "sha256": "a79f0324a0dd490fe3e695e7a7977ca86c5e2a895a8e403ba366d08aeca0250c",
+            "size": 29569
+        },
+        {
+            "name": "Textures/CorgiFX/StageDepthmap.png",
+            "sha256": "dd27edc7d9bfe4bdc1c237bfafa10e738432abaf4832a9d65c6b9418f079aa0b",
+            "size": 9873
+        },
+        {
+            "name": "Textures/CorgiFX/StageMask.png",
+            "sha256": "dd27edc7d9bfe4bdc1c237bfafa10e738432abaf4832a9d65c6b9418f079aa0b",
+            "size": 9873
+        },
+        {
+            "name": "Textures/Dirt.png",
+            "sha256": "d48051b0e69f8e79d1ab8fc4ecfcf91c5236dc40fbe6bf404457ac717ef6f3a4",
+            "size": 989955
+        },
+        {
+            "name": "Textures/DirtOVB.png",
+            "sha256": "8e9b71ae0b09400192cbb2a903aa7f44b9e2077de13339764bdf4fc8c36cbefa",
+            "size": 928550
+        },
+        {
+            "name": "Textures/DirtOVR.png",
+            "sha256": "89d0d5e8b9ffc7623506a5d3efa746d83b13b2adbbad8560bdb51846e44cac13",
+            "size": 1141548
+        },
+        {
+            "name": "Textures/FXShaders/ArcaneBloom_Dirt.png",
+            "sha256": "97a1ea1d13d328fbed460391fe7f5b5a7b06215be0e301d0864de6b361b4288e",
+            "size": 733980
+        },
+        {
+            "name": "Textures/LensDB.png",
+            "sha256": "01dfc02ec6056689633a60f5d8b6899223c68b9c1a8c72f9085195ee63e8a6d9",
+            "size": 266509
+        },
+        {
+            "name": "Textures/LensDB2.png",
+            "sha256": "adf5bc359bfbe4a9bd653f53fe996d4bfe03a8621255d00fd245fab098b32392",
+            "size": 365415
+        },
+        {
+            "name": "Textures/LensDOV.png",
+            "sha256": "013df71a9783d69033a49f53bfad0576117fd9ce6129e0d4e3aa6a48b3c87359",
+            "size": 732123
+        },
+        {
+            "name": "Textures/LensDUV.png",
+            "sha256": "8992b9c377e038253e79a424655208c5cae19b7eb171c7583833ddc641710678",
+            "size": 434278
+        },
+        {
+            "name": "Textures/PD80/pd80_bluenoise.png",
+            "sha256": "df6f9a6ed8eaaeaa5d082b00c01397205920e6d4b6c485808d1db2da7f083843",
+            "size": 392823
+        },
+        {
+            "name": "Textures/PD80/pd80_bluenoise_rgba.png",
+            "sha256": "79ae20b533686c6c90031e4f63a3b73653a7d5ff12f4948ca9b448f6ba097c71",
+            "size": 1049488
+        },
+        {
+            "name": "Textures/PD80/pd80_gaussnoise.png",
+            "sha256": "70f200a55be9f83829b26a1420470c53c595c959bdfff6e501dcdf433e4f6ebd",
+            "size": 666017
+        },
+        {
+            "name": "Textures/SearchTex.png",
+            "sha256": "55a97853ab64174245701accf315ab63d41776c9cb2aa14c675e653684fd96f3",
+            "size": 126
+        },
+        {
+            "name": "Textures/StageDepthmap.png",
+            "sha256": "dd27edc7d9bfe4bdc1c237bfafa10e738432abaf4832a9d65c6b9418f079aa0b",
+            "size": 9873
+        },
+        {
+            "name": "Textures/StageMask.png",
+            "sha256": "dd27edc7d9bfe4bdc1c237bfafa10e738432abaf4832a9d65c6b9418f079aa0b",
+            "size": 9873
+        },
+        {
+            "name": "Textures/SweetFX/AreaTex.png",
+            "sha256": "0044e6b420a8d98a9dc6a60bedbd43f75cd15ac6052fdedfb2f2f55d3077beed",
+            "size": 30346
+        },
+        {
+            "name": "Textures/SweetFX/SearchTex.png",
+            "sha256": "55a97853ab64174245701accf315ab63d41776c9cb2aa14c675e653684fd96f3",
+            "size": 126
+        },
+        {
+            "name": "Textures/UIMask.png",
+            "sha256": "66cd051653f63b01734878566b73a58ac58434e585d1fffef7973c545db84572",
+            "size": 1129
+        },
+        {
+            "name": "Textures/VRToolkit/lut.png",
+            "sha256": "c81d61b0c7caa5cb8ff77b10183f2a00ffc5b4601ef328f7b9368e625fa9a214",
+            "size": 273
+        },
+        {
+            "name": "Textures/blue_noise.dds",
+            "sha256": "2ae8479383b4f90d837c8cc14b7f6732268a3757bc6d1a6034538fb3725aa904",
+            "size": 262272
+        },
+        {
+            "name": "Textures/iMMERSE/AreaLUT.png",
+            "sha256": "bcf4821f8fadd80b591b3b0e953790740e08246873d9f995558aea4c5b60064f",
+            "size": 40836
+        },
+        {
+            "name": "Textures/iMMERSE/iMMERSE_bluenoise.png",
+            "sha256": "3b94176b466650d6af2059af8555bff6ca599861f24986e9e01ccb2c1719fe87",
+            "size": 262548
+        },
+        {
+            "name": "Textures/iMMERSE/iMMERSE_bluenoise_temporal.png",
+            "sha256": "39f098bf2edc84aced80c444095f22f3929510fc1c87b6208156baa07e0cf3c5",
+            "size": 768137
+        },
+        {
+            "name": "Textures/iMMERSE/iMMERSE_bluenoise_temporal128.png",
+            "sha256": "55b7d7f1e9b77c66df5c556583271ceba28d82acbe20b74d58ca7c4d4928c161",
+            "size": 1541876
+        },
+        {
+            "name": "Textures/iMMERSE/iMMERSE_bluenoise_temporal128_s.png",
+            "sha256": "b45c9f3686aa09a5e70a87ea7019913ac0110c13289cb9abf840bcdb709950bb",
+            "size": 966360
+        },
+        {
+            "name": "Textures/iMMERSE/iMMERSE_ggxint.png",
+            "sha256": "04501e89270c38a8f7edaa1c7f9c36be5e8a4254bd73a33b5b46fdc5af4f0299",
+            "size": 1944
+        },
+        {
+            "name": "Textures/iMMERSE/iMMERSE_horizonlut.png",
+            "sha256": "e04330bc9a0707300e72e32e6da9d2ac590e016c96f24e5518d95011dea253c0",
+            "size": 650
+        },
+        {
+            "name": "Textures/iMMERSE/iMMERSE_sobolsampler.png",
+            "sha256": "caf907b732993e434c62d5b1a407ae91b7f1a2e5211065f0fa2dc29344270f64",
+            "size": 321452
+        },
+        {
+            "name": "Textures/iMMERSE_bluenoise.png",
+            "sha256": "05a83f40415e7c717fc6bdfa245e88d7ff3ad4313bd8133ae616c391d9b36c7d",
+            "size": 3671
+        },
+        {
+            "name": "Textures/iMMERSE_bluenoise_temporal.png",
+            "sha256": "39f098bf2edc84aced80c444095f22f3929510fc1c87b6208156baa07e0cf3c5",
+            "size": 768137
+        },
+        {
+            "name": "Textures/lut.png",
+            "sha256": "538f6875350d824760df66ce899f21a6531c036659d768552c2047dff5386386",
+            "size": 19222
+        },
+        {
+            "name": "Textures/mcnoise.png",
+            "sha256": "71b1b051e527430e416c9f9a9bc2f055f0afe5759a33d14df2ef40ebac57af0a",
+            "size": 2554121
+        },
+        {
+            "name": "Textures/pd80_bluenoise.png",
+            "sha256": "feaea98ae7a927420b7f6519b55649db6f735607b146ca3a2784cab650558e85",
+            "size": 262866
+        },
+        {
+            "name": "Textures/pd80_bluenoise_rgba.png",
+            "sha256": "79ae20b533686c6c90031e4f63a3b73653a7d5ff12f4948ca9b448f6ba097c71",
+            "size": 1049488
+        },
+        {
+            "name": "Textures/pd80_gaussnoise.png",
+            "sha256": "b1ec323d55a80d7bc3475c8347fe687649b23a6cf9ec5fbaa86efc7e0b91c2b3",
+            "size": 9863
+        },
+        {
+            "name": "Presets/Realistic.ini",
+            "sha256": "563f2483e42ee07a1d9efb44558c8d0fd76bc702154f4cfeee6e57904afe9898",
+            "size": 18474
+        },
+        {
+            "name": "filters.json",
+            "sha256": "fd63921fc5e33c89d5eb392165af0d365a760a66b8f2ebb0328e58a2a9e59733",
+            "size": 8396
+        },
+        {
+            "name": "Previews/Background Blur.dlss5.webp",
+            "sha256": "9737748d57d47c63dbd732dc5670c219130b29abad0bf5156251264917afbe6b",
+            "size": 127128
+        },
+        {
+            "name": "Previews/Background Blur.webp",
+            "sha256": "e930d388baf74a1e6d964cc6d5cf6ae5b3c26d776e82c15e3bb25ff34d0d7369",
+            "size": 133824
+        },
+        {
+            "name": "Previews/Bright Anime.dlss5.webp",
+            "sha256": "16406c651ed4db5252ffdc71376fe91d02939483277616c88cffd3523bdd15b3",
+            "size": 147974
+        },
+        {
+            "name": "Previews/Bright Anime.webp",
+            "sha256": "f40630c846d86de69ad3e195e4288a09c673b143993d4295241b45090f02f769",
+            "size": 149762
+        },
+        {
+            "name": "Previews/Dark Gloss.dlss5.webp",
+            "sha256": "7ea3b9ce16aebc34fe3feedf5724af71116dab9622f88638be741c38b80723ca",
+            "size": 160090
+        },
+        {
+            "name": "Previews/Dark Gloss.webp",
+            "sha256": "e3691e153c4896dec6f3c53c5d2b1d3971d3b0a1d22132f434a1740e91ed5822",
+            "size": 161274
+        },
+        {
+            "name": "Previews/Disabled.dlss5.webp",
+            "sha256": "4f70aab5b810675bf3a4947bfdef8a321d149b8734b6c44a0114a83481e35e85",
+            "size": 165244
+        },
+        {
+            "name": "Previews/Disabled.webp",
+            "sha256": "d538c41c31cb2c014310b6aaeaa1350bc14bf20400f22901e496763a0b94f1d1",
+            "size": 165376
+        },
+        {
+            "name": "Previews/Hazy Blur.dlss5.webp",
+            "sha256": "37dea593f2b2bab03691fb59de7e125f45704ad9d3aa1fce9d2130a2bcd6f346",
+            "size": 106728
+        },
+        {
+            "name": "Previews/Hazy Blur.webp",
+            "sha256": "de03b3da5507f91b6929da0302b8a4dff6cd3a755149162c99c7cdcd1050b9bf",
+            "size": 112072
+        },
+        {
+            "name": "Previews/MMD Style.dlss5.webp",
+            "sha256": "8391b9703d7cfd8ae7fe4185410c302d4fc061fc9733ffba568bcd2b9027d54b",
+            "size": 151766
+        },
+        {
+            "name": "Previews/MMD Style.webp",
+            "sha256": "a8a9ec8eed4d83f7fedc5658e9787ce17fbbd824f38b8f9452510755996403ec",
+            "size": 150524
+        },
+        {
+            "name": "Previews/More Depth.dlss5.webp",
+            "sha256": "91200cf78c5d8ca9085436b17ea8232f6e34e0cceec425c582e08b6c0c79ddf2",
+            "size": 107838
+        },
+        {
+            "name": "Previews/More Depth.webp",
+            "sha256": "5b0292e660241290cd18d967b264297b3bab5e7a231fe825454ed8ee3c26d943",
+            "size": 113020
+        },
+        {
+            "name": "Previews/Natural Brighten.dlss5.webp",
+            "sha256": "6b529cd1409d2c465b60db75a8c969a8d18f3e77edfe9c23c51fadf9291c4bfc",
+            "size": 178550
+        },
+        {
+            "name": "Previews/Natural Brighten.webp",
+            "sha256": "9fcd6597c0c3a50244de407bf313b2729d76095c0a9f5a752427f677f26c5138",
+            "size": 175682
+        },
+        {
+            "name": "Previews/Realistic.dlss5.webp",
+            "sha256": "c63200d2c2db889a7b4f1d38613cc35e851dae39961cfe07ed912c58c1561d42",
+            "size": 214148
+        },
+        {
+            "name": "Previews/Realistic.webp",
+            "sha256": "31b7b83dd5de4e0bf52743dc42436ea321be16b2825e78fb894dce73dba2aa7a",
+            "size": 193166
+        },
+        {
+            "name": "Previews/Sharpened.dlss5.webp",
+            "sha256": "1f052c1d27b4e5b77fcb588c98e04dd24d49b00dfd00653969b48334299bf603",
+            "size": 167726
+        },
+        {
+            "name": "Previews/Sharpened.webp",
+            "sha256": "1f052c1d27b4e5b77fcb588c98e04dd24d49b00dfd00653969b48334299bf603",
+            "size": 167726
+        },
+        {
+            "name": "Previews/Warm Gold Gloss.dlss5.webp",
+            "sha256": "05800165f563d68fd3bae88ab94ea40718116283c01ca299e866ff7142def0de",
+            "size": 133482
+        },
+        {
+            "name": "Previews/Warm Gold Gloss.webp",
+            "sha256": "d6bba6f9aff98775553a1a002fea4bdeb286a112fdd2358855a039455da409ed",
+            "size": 148256
+        },
+        {
+            "name": "Previews/Warm Heavy Shadows.dlss5.webp",
+            "sha256": "92314050ada8077f73ddd47198698effc6b05dc9f88dcbe66d211372463c720c",
+            "size": 121678
+        },
+        {
+            "name": "Previews/Warm Heavy Shadows.webp",
+            "sha256": "7deec2a252990575017e83c90161fdee7f42881090cb19d626102e84ea2fd037",
+            "size": 121854
+        },
+        {
+            "name": "Previews/Warm Pink.dlss5.webp",
+            "sha256": "58bb48310793ce363bd3a9a6337455a149cd5133641a331d452309b2fcb11c61",
+            "size": 171992
+        },
+        {
+            "name": "Previews/Warm Pink.webp",
+            "sha256": "22d06d5f9435e8ca31c83bfc58c4f3a0def5344e8739ae6fffc5ee375a889887",
+            "size": 174296
+        },
+        {
+            "name": "Previews/Widescreen Film.dlss5.webp",
+            "sha256": "b6d1c59fdacb387a099b0ff208cb40571b8fbeb916706cfa2f6f2536f37db955",
+            "size": 187194
+        },
+        {
+            "name": "Previews/Widescreen Film.webp",
+            "sha256": "84afef6fce76a4911bd6e716f598f6064fc5696c07f488064ab8dc6ef67c203f",
+            "size": 194222
+        },
+        {
+            "name": "Previews/Realistic.orig.webp",
+            "sha256": "5a639a85eeeff08e8b8927774db4caeda5df894f5686eb365738f403653d174d",
+            "size": 207148
+        },
+        {
+            "name": "Previews/Realistic.base_dlss5.webp",
+            "sha256": "c012fd777ca6abd67f7add5136402df490aa3be7899f801ae051807ce1ae3000",
+            "size": 229768
+        }
+    ]
+}
