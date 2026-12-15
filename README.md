@@ -32,7 +32,7 @@ Choose from presets for realistic scenes, anime, clarity, soft lighting, cinemat
 
 - Back up game files and personal settings before applying modifications.
 - Results and performance vary with hardware, resolution, and game settings.
-- Runtime logs are not included in this repository.
 - See the included license files for third-party components.
 
 **简体中文**：请参阅 [中文说明](README.zh-CN.md)。
+
