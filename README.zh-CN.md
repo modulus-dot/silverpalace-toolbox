@@ -1,24 +1,37 @@
 [English](README.md) | **简体中文**
 
-# 白银之城画面工具箱 v1.7.5
+# 白银之城画面工具箱 v1.7.6
 
 在《白银之城》中预览 ReShade 滤镜、切换画面预设，从创意工坊安装 PAK，按角色或功能管理 Mod。
 
-[1.7.5 更新公告与 SHA-256](https://github.com/modulus-dot/silverpalace-toolbox/releases/tag/v1.7.5) · [下载页](https://dl.modulus.top/releases/silverpalace-toolbox/1.7.5/index.html) · [夸克网盘](https://pan.quark.cn/s/5f88f036f9ed)
+[1.7.6 更新公告与 SHA-256](https://github.com/modulus-dot/silverpalace-toolbox/releases/tag/v1.7.6) · [下载页](https://dl.modulus.top/releases/silverpalace-toolbox/1.7.6/index.html) · [夸克网盘](https://pan.quark.cn/s/5f88f036f9ed)
 
 ## 下载安装
 
-只需下载一个安装包。仅使用 Mod 或想稍后再装画质包，选**核心版**。想一次装好画质包，按显卡选择**完整版**。
+[下载 v1.7.6 核心版 · Windows x64 · 149.0 MiB](https://github.com/modulus-dot/silverpalace-toolbox/releases/download/v1.7.6/SilverPalaceToolbox-1.7.6-Setup-x64.exe)
 
-| Windows x64 安装包 | 适用显卡 | 画质包 | 大小 |
-| --- | --- | --- | ---: |
-| [核心版](https://github.com/modulus-dot/silverpalace-toolbox/releases/download/v1.7.5/SilverPalaceToolbox-1.7.5-Setup-x64.exe) | 所有显卡 | 可稍后下载 | 144.9 MiB |
-| [完整版 RTX50](https://github.com/modulus-dot/silverpalace-toolbox/releases/download/v1.7.5/SilverPalaceToolbox-1.7.5-Full-RTX50-Setup-x64.exe) | GeForce RTX 50 系列 | 已包含 | 343.8 MiB |
-| [完整版 RTX20-40](https://github.com/modulus-dot/silverpalace-toolbox/releases/download/v1.7.5/SilverPalaceToolbox-1.7.5-Full-RTX20-40-Setup-x64.exe) | GeForce RTX 20、30、40 系列，AMD 或 Intel | 已包含 | 353.1 MiB |
+本次仅提供通用核心版，不含画质包。需要画质增强时，可在「软件更新」中按显卡下载。已有画质包会保留。
 
-**旧独立版 1.0 / 1.1** 请退出工具箱，运行上方安装包覆盖安装。旧版无法在线升级，覆盖安装会保留设置和已有画质包。1.7 系列可在「软件更新」中检查更新。
+1.7 系列可在「软件更新」中检查更新。**旧独立版 1.0 / 1.1** 请退出工具箱，运行安装包覆盖安装，以保留设置和已安装的画质包。
 
-请运行上表中的 `.exe` 安装包。GitHub 的「Download ZIP」和「Source code」压缩包均不包含新版安装程序。
+请运行上方的 `.exe` 安装包。GitHub 自动生成的 ZIP 压缩包无法安装新版工具箱。
+
+## 1.7.6 局内换装与热重载内测
+
+**首次使用热重载时，先启用至少一个外观 Mod，再从工具箱带着它进入游戏。** 热重载默认开启。需要关闭时，请退出游戏，在「Mod 管理 → Mod 启动与设置」中关闭。普通 Mod 仍可在启动前选择。
+
+| 操作 | 默认快捷键 |
+| --- | --- |
+| 显示或隐藏局内弹窗 | `Alt+W` |
+| 还原或重新生效 | `F7` |
+| 强制重载 | `F10` |
+| 开关自由视角 / 锁定相机 | `F9` / `F11` |
+| 开关自由视角自带的反虚化 | `F8` |
+
+- 热重载就绪后，可在游戏中导入和启用外观。角色页与弹窗同步「单选」，开启后下次选择新外观时会关闭同分类的其他外观。替换、删除 Mod 或切换启动脚本仍需退出游戏。
+- 在「快捷键 → Mod 控制」查看实际键位。使用 MuninMenu 时请将 `F7` 留给菜单。出现透明或部件缺失时先按当前强制重载键。若问题仍在，请在重启前从「诊断与日志」导出反馈包。
+- **独立反虚化 v1.1** 随「使用 Mod」默认启用。已开启 Mod 的用户下次从工具箱启动时会自动添加，已有同名包保留原选择。在「功能 Mod」可单独关闭，`F8` 仅控制自由视角自带的效果。
+- 在「角色与皮肤 → 载具」可找到液银马匹。启动时可检查已启用的 Mod 并补齐缺失文件。
 
 ## 首次使用
 
@@ -28,7 +41,7 @@
 
 <p align="center"><img src="docs/images/home-zh.png" alt="白银之城画面工具箱主页" width="900"></p>
 
-## 1.7.5 工坊下载与整合包
+## 工坊下载与整合包
 
 1. **登录并下载**。在「Mod 管理」打开创意工坊，注册或登录 Modulus 账号。点击支持直装的作品最右侧的「站内下载」。可下载的内容取决于账号权益。
 2. **管理任务**。点击标题栏的「下载管理」查看进度和速度，也可以暂停、继续、取消或重试。离开「Mod 管理」后仍会下载。退出游戏并回到该页即可完成自动安装，退出工具箱会清空任务列表。
@@ -48,7 +61,7 @@
 
 ### B 服外观 Mod 未显示
 
-首次识别到 B 服时，工具箱会自动添加并启用「B服启动脚本 - LuaAppOld」。该 PAK 会替换游戏启动脚本，其他渠道不会自动添加。**如果游戏启动异常，请在「Mod 管理 → 功能 Mod」关闭此项。** 手动关闭后会保持关闭。
+首次识别到 B 服时，工具箱会自动添加并启用「B服启动脚本 - LuaAppOld」。该 PAK 会替换游戏启动脚本，其他渠道默认关闭。若 Mod 未生效，可从「诊断与日志」查看 LuaAppOld，退出游戏后再手动尝试。**如果游戏启动异常，请在「Mod 管理 → 功能 Mod」关闭此项。** 手动关闭后会保持关闭。
 
 可在「诊断与日志」检查游戏渠道和最近一次启动时的 PAK 目录扫描记录。实际显示效果请进入游戏确认。
 

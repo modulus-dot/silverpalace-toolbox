@@ -1,24 +1,37 @@
 **English** | [简体中文](README.zh-CN.md)
 
-# Silver Palace Graphics Toolbox v1.7.5
+# Silver Palace Graphics Toolbox v1.7.6
 
 Preview ReShade filters and switch visual presets in Silver Palace. Install PAKs from the Workshop and organize Mods by character or function.
 
-[Release notes and SHA-256](https://github.com/modulus-dot/silverpalace-toolbox/releases/tag/v1.7.5) · [Download page](https://dl.modulus.top/releases/silverpalace-toolbox/1.7.5/index.html) · [Quark mirror](https://pan.quark.cn/s/5f88f036f9ed)
+[Release notes and SHA-256](https://github.com/modulus-dot/silverpalace-toolbox/releases/tag/v1.7.6) · [Download page](https://dl.modulus.top/releases/silverpalace-toolbox/1.7.6/index.html) · [Quark mirror](https://pan.quark.cn/s/5f88f036f9ed)
 
 ## Download and install
 
-Choose **Core** if you only want Mods or prefer to download a quality pack later. To include the pack, choose the **Full** installer for your GPU.
+[Download v1.7.6 Core · Windows x64 · 149.0 MiB](https://github.com/modulus-dot/silverpalace-toolbox/releases/download/v1.7.6/SilverPalaceToolbox-1.7.6-Setup-x64.exe)
 
-| Windows x64 installer | Graphics card | Quality pack | Size |
-| --- | --- | --- | ---: |
-| [Core](https://github.com/modulus-dot/silverpalace-toolbox/releases/download/v1.7.5/SilverPalaceToolbox-1.7.5-Setup-x64.exe) | All GPUs | Download later | 144.9 MiB |
-| [Full RTX50](https://github.com/modulus-dot/silverpalace-toolbox/releases/download/v1.7.5/SilverPalaceToolbox-1.7.5-Full-RTX50-Setup-x64.exe) | GeForce RTX 50 series | Included | 343.8 MiB |
-| [Full RTX20-40](https://github.com/modulus-dot/silverpalace-toolbox/releases/download/v1.7.5/SilverPalaceToolbox-1.7.5-Full-RTX20-40-Setup-x64.exe) | GeForce RTX 20, 30 or 40 series, AMD or Intel | Included | 353.1 MiB |
+This release provides one core installer for all GPUs. Download an optional quality pack from **Software Updates**. Existing quality packs are kept.
 
-**Standalone versions 1.0 and 1.1** require a manual upgrade. Close the toolbox and run the installer over the existing installation to keep your settings and quality pack. On 1.7.x, check for updates under **Software Updates**.
+On 1.7.x, check for updates under **Software Updates**. **Standalone versions 1.0 and 1.1** require a manual upgrade. Close the toolbox and run the installer over the existing installation to keep your settings and quality pack.
 
-Run one of the `.exe` installers above. GitHub’s **Download ZIP** and **Source code** archives do not include the current installer.
+Run the `.exe` installer above. GitHub’s automatic ZIP archives do not include the current installer.
+
+## Mod overlay and hot reload beta in 1.7.6
+
+**Before your first hot reload session, enable at least one appearance Mod and enter the game with it from the toolbox.** Hot reload is on by default. To turn it off, close the game and open **Mods → Launch & settings**. You can still select regular Mods before launch.
+
+| Action | Default shortcut |
+| --- | --- |
+| Show or hide the overlay | `Alt+W` |
+| Restore or reapply Mods | `F7` |
+| Force reload | `F10` |
+| Toggle FreeCam / lock camera | `F9` / `F11` |
+| Toggle FreeCam’s own Anti-Dither | `F8` |
+
+- Once hot reload is ready, import and enable outfits during play. **Single select** syncs between character pages and the overlay. The next outfit you select turns off others in that category. Close the game to replace or delete Mods or change startup scripts.
+- Check your bindings under **Hotkeys → Mod controls**. Reserve `F7` for MuninMenu if installed. For missing parts or transparency, try your Force reload key. If the problem persists, export a feedback bundle from **Diagnostics & Logs** before restarting.
+- **Standalone Anti-Dither v1.1** is enabled by default with **Use Mods**. If Mods are already on, it is added at the next launch from the toolbox. Existing imports keep their state. Turn the PAK off in **Function Mods**. `F8` only controls the FreeCam effect.
+- Find Silverium Pegasus skins under **Characters → Vehicle**. The launcher can check enabled Mods and restore missing files.
 
 ## First launch
 
@@ -28,7 +41,7 @@ Run one of the `.exe` installers above. GitHub’s **Download ZIP** and **Source
 
 <p align="center"><img src="docs/images/home-en.png" alt="Silver Palace Graphics Toolbox home" width="900"></p>
 
-## Workshop downloads and mod packs in 1.7.5
+## Workshop downloads and mod packs
 
 1. **Choose a Mod.** Open the Workshop from **Mods** and sign in or create a Modulus account. Select **Direct download** on the far right of an eligible card. Access depends on your account.
 2. **Track the download.** Open **Downloads** in the title bar to check speed and progress, pause, resume, cancel or retry. Downloads continue when you leave **Mods**. Close the game and return to **Mods** to finish installation. Quitting the toolbox clears the queue.
@@ -48,7 +61,7 @@ Select your Workshop username to check download access, use access cards and red
 
 ### Missing appearance Mods on Bilibili
 
-The first time the toolbox detects a Bilibili installation, it adds and enables **LuaAppOld**. This PAK replaces a game startup script. Other channels skip this step. **If the game fails to start, disable LuaAppOld under Mods → Function Mods.** It stays off until you enable it again.
+The first time the toolbox detects a Bilibili installation, it adds and enables **LuaAppOld**. This PAK replaces a game startup script. On other channels it stays off by default. If Mods have no effect, select **View LuaAppOld** in **Diagnostics & Logs** and close the game to try it manually. **If the game fails to start, disable LuaAppOld under Mods → Function Mods.** It stays off until you enable it again.
 
 Check the game channel and the most recent startup scan of the PAK folder in **Diagnostics**. Confirm the visual result in game.
 
