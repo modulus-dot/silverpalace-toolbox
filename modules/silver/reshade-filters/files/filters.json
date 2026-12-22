@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "tagNames": {
+    "风景": "Scenery",
+    "人物": "Portrait",
+    "写实": "Realistic",
+    "电影": "Cinematic",
+    "动漫": "Anime",
+    "柔和": "Soft",
+    "光影": "Lighting",
+    "清晰": "Sharp",
+    "景深": "Bokeh",
+    "立体": "Depth",
+    "质感": "Gloss"
+  },
+  "presets": {
+    "Realistic.ini": {
+      "title": {
+        "zh": "写实",
+        "en": "Realistic"
+      },
+      "scene": "scenery",
+      "tags": [
+        "风景",
+        "写实"
+      ],
+      "note": "去除原版偏黄雾感，微调色温、对比与饱和度，建筑石材与天空层次更近真实光影，极轻几乎不吃性能，专攻大世界与建筑风貌。",
+      "noteEn": "Clears the warm haze with subtle contrast, temperature and saturation tuning for true-to-life architecture and skies. Very light; tailored for scenery.",
+      "order": 1
+    },
+    "Natural Brighten.ini": {
+      "title": {
+        "zh": "通透原色",
+        "en": "Natural Clarity"
+      },
+      "from": [
+        "自用pro.ini",
+        "Natural Plus.ini"
+      ],
+      "scene": "both",
+      "tags": [
+        "风景",
+        "人物",
+        "光影"
+      ],
+      "note": "镜面全局光照、曝光融合与重打光协同提亮暗部，忠实保留原画色彩同时增强材质与金属反光，人物与大世界都百搭。较吃性能。",
+      "noteEn": "Specular GI, exposure fusion and relighting lift shadows and polish metallic highlights while staying faithful to original colors. Fairly heavy.",
+      "order": 2
+    },
+    "Bright Anime.ini": {
+      "title": {
+        "zh": "明快光影",
+        "en": "Vibrant Anime"
+      },
+      "from": [
+        "动漫风格.ini",
+        "Fresh Anime.ini"
+      ],
+      "scene": "both",
+      "tags": [
+        "风景",
+        "人物",
+        "动漫"
+      ],
+      "note": "全局光照加 ReGrade 调色与重打光，画面明快清透、角色五官与服饰发色更鲜亮，兼顾日常跑图与角色立绘质感。较吃性能。",
+      "noteEn": "RTGI with ReGrade and relighting delivers crisp, lively colors and bright character lighting across everyday play and portraits. Fairly heavy.",
+      "order": 3
+    },
+    "Sharpened.ini": {
+      "title": {
+        "zh": "清透锐化",
+        "en": "Crisp Detail"
+      },
+      "from": [
+        "EDH.ini",
+        "Crisp Clear.ini"
+      ],
+      "scene": "both",
+      "tags": [
+        "风景",
+        "人物",
+        "清晰"
+      ],
+      "note": "HDR 提亮搭配环境光遮蔽、屏幕反射与快速锐化，画面干净利落、发丝与建筑边缘纹理分明，适合日常全程开启。",
+      "noteEn": "HDR brightening with MXAO, screen reflections and fast sharpening for crisp hair strands and architectural detail during everyday play.",
+      "order": 4
+    },
+    "Warm Pink.ini": {
+      "title": {
+        "zh": "粉调暖光",
+        "en": "Warm Rose"
+      },
+      "from": [
+        "暖粉.ini"
+      ],
+      "scene": "both",
+      "tags": [
+        "人物",
+        "风景",
+        "柔和"
+      ],
+      "note": "Lightroom 暖粉调色加柔和泛光与轻微锐化，肤色红润温柔、阳光泛出淡淡粉金氛围，人物与暖色街景皆宜。",
+      "noteEn": "Warm rose Lightroom grading with soft bloom and gentle sharpening gives skin a rosy glow and bathes sunlit streets in pastel warmth.",
+      "order": 5
+    },
+    "Warm Heavy Shadows.ini": {
+      "title": {
+        "zh": "日落琥珀",
+        "en": "Amber Sunset"
+      },
+      "from": [
+        "暖调重阴影.ini"
+      ],
+      "scene": "both",
+      "tags": [
+        "风景",
+        "人物",
+        "电影",
+        "光影"
+      ],
+      "note": "双重 HDR 泛光叠加色阶与环境光，营造深阴影与浓郁琥珀暖光，宛如黄昏逆光大片，街景剪影与角色氛围感俱佳。",
+      "noteEn": "Double HDR bloom, levels and ambient light create deep shadows and rich amber backlighting like a golden-hour film frame.",
+      "order": 6
+    },
+    "More Depth.ini": {
+      "title": {
+        "zh": "深邃暗影",
+        "en": "Deep Gothic"
+      },
+      "from": [
+        "更立体.ini"
+      ],
+      "scene": "both",
+      "tags": [
+        "风景",
+        "人物",
+        "立体",
+        "光影"
+      ],
+      "note": "三重环境光遮蔽叠加双重局部对比与重打光，大幅拉深阴影、强化暗部立体雕塑感，呈现冷峻深邃的哥特暗黑氛围。",
+      "noteEn": "Triple ambient occlusion with dual clarity and relighting carves deep, sculptural shadows for a dramatic Gothic mood.",
+      "order": 7
+    },
+    "Widescreen Film.ini": {
+      "title": {
+        "zh": "宽屏电影",
+        "en": "Widescreen Cinema"
+      },
+      "from": [
+        "高级质感.ini",
+        "Cinematic.ini"
+      ],
+      "scene": "scenery",
+      "tags": [
+        "风景",
+        "电影"
+      ],
+      "note": "搭载快速全局光照、远景雾效与上下电影黑边，强化建筑层次与大片临场感，更适合大世界风景、剧情过场与电影感构图。",
+      "noteEn": "Fast global illumination, distance fog and cinema letterbox bars elevate architecture and wide vistas into filmic frames.",
+      "order": 8
+    },
+    "MMD Style.ini": {
+      "title": {
+        "zh": "白皙柔肤",
+        "en": "Porcelain Soft"
+      },
+      "from": [
+        "MMD看篇.ini",
+        "MMD Clear.ini"
+      ],
+      "scene": "portrait",
+      "tags": [
+        "人物",
+        "柔和",
+        "动漫"
+      ],
+      "note": "柔化降噪配合对比拉伸与 HDR 泛光，肤色白净通透、高光柔滑，类似 MMD 精修渲染，最适合近景人像与剧情特写。",
+      "noteEn": "Smart denoising with contrast stretch and blooming HDR produces airy, porcelain-smooth skin like an MMD render; best for portraits.",
+      "order": 9
+    },
+    "Background Blur.ini": {
+      "title": {
+        "zh": "人像虚化",
+        "en": "Portrait Bokeh"
+      },
+      "from": [
+        "focus.ini",
+        "Portrait Focus.ini"
+      ],
+      "scene": "portrait",
+      "tags": [
+        "人物",
+        "景深"
+      ],
+      "note": "ADOF 大光圈景深虚化叠加 HDR 与屏幕反射，柔和虚化背景杂景、突出近景人物主体，专为角色拍照特写打造。",
+      "noteEn": "Wide-aperture ADOF bokeh paired with HDR and reflections softens busy backgrounds to make close-up character shots pop.",
+      "order": 10
+    },
+    "Hazy Blur.ini": {
+      "title": {
+        "zh": "柔焦梦境",
+        "en": "Dreamy Bokeh"
+      },
+      "from": [
+        "朦胧虚化.ini"
+      ],
+      "scene": "portrait",
+      "tags": [
+        "人物",
+        "景深",
+        "柔和"
+      ],
+      "note": "在景深虚化基础上叠加 qUINT 柔光泛晕，亮部泛起朦胧柔焦光环，自带梦幻滤镜氛围，适合特写写真与氛围截图。",
+      "noteEn": "Combines shallow depth-of-field bokeh with hazy qUINT bloom for a glowing, dreamlike soft-focus portrait look.",
+      "order": 11
+    },
+    "Dark Gloss.ini": {
+      "title": {
+        "zh": "冷白油光",
+        "en": "Porcelain Gloss"
+      },
+      "from": [
+        "油光.ini",
+        "Wet Gloss.ini"
+      ],
+      "scene": "portrait",
+      "tags": [
+        "人物",
+        "质感",
+        "光影"
+      ],
+      "note": "三重环境光遮蔽加屏幕空间反射，赋予皮肤与皮革冷白瓷感高光与深邃暗部，人物近景材质反光表现突出。",
+      "noteEn": "Triple ambient occlusion with screen-space reflections gives skin and leather cool porcelain specular shine and deep shadow contrast.",
+      "order": 12
+    },
+    "Warm Gold Gloss.ini": {
+      "title": {
+        "zh": "鎏金油光",
+        "en": "Gilded Gloss"
+      },
+      "from": [
+        "丝滑油光.ini",
+        "Golden Gloss.ini"
+      ],
+      "scene": "portrait",
+      "tags": [
+        "人物",
+        "质感",
+        "光影"
+      ],
+      "note": "自动 HDR 配合屏幕反射与重打光，呈现高对比暖金色调与强烈鎏金油亮质感，人物发丝、饰品与肌肤高光华丽耀眼。较吃性能。",
+      "noteEn": "Auto HDR, reflections and relighting bathe characters in high-contrast gilded highlights and glossy skin sheen. Fairly heavy.",
+      "order": 13
+    }
+  }
+}

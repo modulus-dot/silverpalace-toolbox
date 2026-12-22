@@ -1,0 +1,76 @@
+2026-12-19T18:02:18.705Z Game (CN · Official · Last used): D:\SilverPalaceGames\Silver Palace\SilverPalaceClient.exe | 游戏位置（国服 · 官方 · 上次使用）：D:\SilverPalaceGames\Silver Palace\SilverPalaceClient.exe
+2026-12-19T18:02:18.705Z Official launcher: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 官方启动器：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-19T18:02:18.716Z started 1.7.2 toolbox=D:\work\SilverPalaceToolbox\silver packaged=true
+2026-12-20T12:20:08.481Z Game (CN · Official · Last used): D:\SilverPalaceGames\Silver Palace\SilverPalaceClient.exe | 游戏位置（国服 · 官方 · 上次使用）：D:\SilverPalaceGames\Silver Palace\SilverPalaceClient.exe
+2026-12-20T12:20:08.481Z Official launcher: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 官方启动器：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-20T12:20:08.496Z started 1.7.2 toolbox=D:\work\SilverPalaceToolbox\silver packaged=true
+2026-12-20T12:25:04.776Z Game (CN · Official · Last used): D:\SilverPalaceGames\Silver Palace\SilverPalaceClient.exe | 游戏位置（国服 · 官方 · 上次使用）：D:\SilverPalaceGames\Silver Palace\SilverPalaceClient.exe
+2026-12-20T12:25:04.776Z Official launcher: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 官方启动器：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-20T12:25:04.788Z started 1.7.4 toolbox=D:\work\SilverPalaceToolbox\silver packaged=true
+2026-12-20T12:26:52.443Z Found the game (CN · Official · Last used): D:\SilverPalaceGames\Silver Palace; launcher: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 找到游戏（国服 · 官方 · 上次使用）：D:\SilverPalaceGames\Silver Palace；启动器：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-20T12:26:52.443Z Found the game (CN · Bilibili · Launcher record): E:\SilverPalaceLauncherBilibili\Game\Silver Palace BiliBili; launcher: E:\SilverPalaceLauncherBilibili\Launcher.exe | 找到游戏（国服 · B服 · 官方启动器记录）：E:\SilverPalaceLauncherBilibili\Game\Silver Palace BiliBili；启动器：E:\SilverPalaceLauncherBilibili\Launcher.exe
+2026-12-20T12:26:52.443Z Found the game (CN · TapTap · Launcher record): D:\TapTap\PC Games\754910\taptap\Game\Silver Palace Tap; launcher: D:\TapTap\PC Games\754910\taptap\Launcher.exe | 找到游戏（国服 · TapTap · 官方启动器记录）：D:\TapTap\PC Games\754910\taptap\Game\Silver Palace Tap；启动器：D:\TapTap\PC Games\754910\taptap\Launcher.exe
+2026-12-20T12:35:33.260Z Found the game (CN · Official · Last used): D:\SilverPalaceGames\Silver Palace; launcher: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 找到游戏（国服 · 官方 · 上次使用）：D:\SilverPalaceGames\Silver Palace；启动器：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-20T12:35:33.261Z Found the game (CN · Bilibili · Launcher record): E:\SilverPalaceLauncherBilibili\Game\Silver Palace BiliBili; launcher: E:\SilverPalaceLauncherBilibili\Launcher.exe | 找到游戏（国服 · B服 · 官方启动器记录）：E:\SilverPalaceLauncherBilibili\Game\Silver Palace BiliBili；启动器：E:\SilverPalaceLauncherBilibili\Launcher.exe
+2026-12-20T12:35:33.261Z Found the game (CN · TapTap · Launcher record): D:\TapTap\PC Games\754910\taptap\Game\Silver Palace Tap; launcher: D:\TapTap\PC Games\754910\taptap\Launcher.exe | 找到游戏（国服 · TapTap · 官方启动器记录）：D:\TapTap\PC Games\754910\taptap\Game\Silver Palace Tap；启动器：D:\TapTap\PC Games\754910\taptap\Launcher.exe
+2026-12-20T12:35:35.526Z Official launcher: E:\SilverPalaceLauncherBilibili\Launcher.exe | 官方启动器：E:\SilverPalaceLauncherBilibili\Launcher.exe
+2026-12-20T12:35:35.526Z Game (CN · Bilibili · Chosen manually): E:\SilverPalaceLauncherBilibili\Game\Silver Palace BiliBili\SilverPalaceClient.exe | 游戏位置（国服 · B服 · 手动选择）：E:\SilverPalaceLauncherBilibili\Game\Silver Palace BiliBili\SilverPalaceClient.exe
+2026-12-20T12:35:45.293Z Mode: vanilla. ReShade DLSS5 was taken out of the game folder; its settings are kept and come back when you switch back. | 模式：原版画面。ReShade DLSS5 已移出游戏目录，设置已保存，换回时会自动装回。
+2026-12-20T12:35:53.301Z Installed and verified 15 files.
+2026-12-20T12:35:53.311Z ReShade DLSS5 installed (Binaries\Win64\d3d12.dll); 15 files verified. Replaced files were backed up. | ReShade DLSS5 安装完成（Binaries\Win64\d3d12.dll），已校验 15 个文件。原文件均已备份。
+2026-12-20T12:35:54.591Z Filters synced into the game: 152 files copied, 0 removed. | 滤镜已同步到游戏：复制 152 个文件，移除 0 个。
+2026-12-20T12:35:54.614Z Mode: ReShade DLSS5 (quality and frame generation). | 模式：ReShade DLSS5（画质增强与帧生成）。
+2026-12-20T12:42:04.679Z Opened the official launcher; press Play there: E:\SilverPalaceLauncherBilibili\Launcher.exe | 已打开官方启动器，请在启动器里点「开始游戏」：E:\SilverPalaceLauncherBilibili\Launcher.exe
+2026-12-20T12:57:28.401Z Found the game (CN · Bilibili · Last used): E:\SilverPalaceLauncherBilibili\Game\Silver Palace BiliBili; launcher: E:\SilverPalaceLauncherBilibili\Launcher.exe | 找到游戏（国服 · B服 · 上次使用）：E:\SilverPalaceLauncherBilibili\Game\Silver Palace BiliBili；启动器：E:\SilverPalaceLauncherBilibili\Launcher.exe
+2026-12-20T12:57:28.401Z Found the game (CN · Official · Launcher record): D:\SilverPalaceGames\Silver Palace; launcher: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 找到游戏（国服 · 官方 · 官方启动器记录）：D:\SilverPalaceGames\Silver Palace；启动器：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-20T12:57:28.401Z Found the game (CN · TapTap · Launcher record): D:\TapTap\PC Games\754910\taptap\Game\Silver Palace Tap; launcher: D:\TapTap\PC Games\754910\taptap\Launcher.exe | 找到游戏（国服 · TapTap · 官方启动器记录）：D:\TapTap\PC Games\754910\taptap\Game\Silver Palace Tap；启动器：D:\TapTap\PC Games\754910\taptap\Launcher.exe
+2026-12-20T12:57:34.155Z Game (CN · Official · Chosen manually): D:\SilverPalaceGames\Silver Palace\SilverPalaceClient.exe | 游戏位置（国服 · 官方 · 手动选择）：D:\SilverPalaceGames\Silver Palace\SilverPalaceClient.exe
+2026-12-20T12:57:34.155Z Official launcher: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 官方启动器：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-20T12:58:45.216Z Opened the official launcher; press Play there: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 已打开官方启动器，请在启动器里点「开始游戏」：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-20T13:37:18.149Z Found the game (CN · Bilibili · Launcher record): E:\SilverPalaceLauncherBilibili\Game\Silver Palace BiliBili; launcher: E:\SilverPalaceLauncherBilibili\Launcher.exe | 找到游戏（国服 · B服 · 官方启动器记录）：E:\SilverPalaceLauncherBilibili\Game\Silver Palace BiliBili；启动器：E:\SilverPalaceLauncherBilibili\Launcher.exe
+2026-12-20T13:37:18.149Z Found the game (CN · Official · Last used): D:\SilverPalaceGames\Silver Palace; launcher: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 找到游戏（国服 · 官方 · 上次使用）：D:\SilverPalaceGames\Silver Palace；启动器：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-20T13:37:18.149Z Found the game (CN · TapTap · Launcher record): D:\TapTap\PC Games\754910\taptap\Game\Silver Palace Tap; launcher: D:\TapTap\PC Games\754910\taptap\Launcher.exe | 找到游戏（国服 · TapTap · 官方启动器记录）：D:\TapTap\PC Games\754910\taptap\Game\Silver Palace Tap；启动器：D:\TapTap\PC Games\754910\taptap\Launcher.exe
+2026-12-20T13:37:28.684Z Game (CN · Bilibili · Chosen manually): E:\SilverPalaceLauncherBilibili\Game\Silver Palace BiliBili\SilverPalaceClient.exe | 游戏位置（国服 · B服 · 手动选择）：E:\SilverPalaceLauncherBilibili\Game\Silver Palace BiliBili\SilverPalaceClient.exe
+2026-12-20T13:37:28.684Z Official launcher: E:\SilverPalaceLauncherBilibili\Launcher.exe | 官方启动器：E:\SilverPalaceLauncherBilibili\Launcher.exe
+2026-12-20T15:29:46.494Z Game (CN · Bilibili · Last used): E:\SilverPalaceLauncherBilibili\Game\Silver Palace BiliBili\SilverPalaceClient.exe | 游戏位置（国服 · B服 · 上次使用）：E:\SilverPalaceLauncherBilibili\Game\Silver Palace BiliBili\SilverPalaceClient.exe
+2026-12-20T15:29:46.494Z Official launcher: E:\SilverPalaceLauncherBilibili\Launcher.exe | 官方启动器：E:\SilverPalaceLauncherBilibili\Launcher.exe
+2026-12-20T15:29:46.504Z started 1.7.4 toolbox=D:\work\SilverPalaceToolbox\silver packaged=true
+2026-12-20T15:30:01.023Z FreeCam & Anti-Dither enabled (in-game: F9 FreeCam, F10 Anti-Dither, F11 Lock Camera). | 已开启虚化自由视角（游戏内 F9 自由视角、F10 反虚化、F11 锁定相机）。
+2026-12-20T15:30:05.501Z Found the game (CN · Bilibili · Last used): E:\SilverPalaceLauncherBilibili\Game\Silver Palace BiliBili; launcher: E:\SilverPalaceLauncherBilibili\Launcher.exe | 找到游戏（国服 · B服 · 上次使用）：E:\SilverPalaceLauncherBilibili\Game\Silver Palace BiliBili；启动器：E:\SilverPalaceLauncherBilibili\Launcher.exe
+2026-12-20T15:30:05.501Z Found the game (CN · Official · Launcher record): D:\SilverPalaceGames\Silver Palace; launcher: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 找到游戏（国服 · 官方 · 官方启动器记录）：D:\SilverPalaceGames\Silver Palace；启动器：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-20T15:30:05.501Z Found the game (CN · TapTap · Launcher record): D:\TapTap\PC Games\754910\taptap\Game\Silver Palace Tap; launcher: D:\TapTap\PC Games\754910\taptap\Launcher.exe | 找到游戏（国服 · TapTap · 官方启动器记录）：D:\TapTap\PC Games\754910\taptap\Game\Silver Palace Tap；启动器：D:\TapTap\PC Games\754910\taptap\Launcher.exe
+2026-12-20T15:30:17.392Z Game (CN · Official · Chosen manually): D:\SilverPalaceGames\Silver Palace\SilverPalaceClient.exe | 游戏位置（国服 · 官方 · 手动选择）：D:\SilverPalaceGames\Silver Palace\SilverPalaceClient.exe
+2026-12-20T15:30:17.392Z Official launcher: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 官方启动器：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-20T15:31:01.177Z Opened the official launcher; press Play there: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 已打开官方启动器，请在启动器里点「开始游戏」：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-20T18:27:01.623Z Game (CN · Official · Last used): D:\SilverPalaceGames\Silver Palace\SilverPalaceClient.exe | 游戏位置（国服 · 官方 · 上次使用）：D:\SilverPalaceGames\Silver Palace\SilverPalaceClient.exe
+2026-12-20T18:27:01.623Z Official launcher: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 官方启动器：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-20T18:27:01.627Z started 1.7.5 toolbox=D:\work\SilverPalaceToolbox\silver packaged=true
+2026-12-20T18:28:54.719Z Opened the official launcher; press Play there: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 已打开官方启动器，请在启动器里点「开始游戏」：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-20T18:39:17.545Z Opened the official launcher; press Play there: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 已打开官方启动器，请在启动器里点「开始游戏」：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-21T06:15:24.920Z Opened the official launcher; press Play there: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 已打开官方启动器，请在启动器里点「开始游戏」：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-21T06:23:47.654Z Opened the official launcher; press Play there: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 已打开官方启动器，请在启动器里点「开始游戏」：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-21T08:36:14.958Z Opened the official launcher; press Play there: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 已打开官方启动器，请在启动器里点「开始游戏」：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-21T09:15:06.450Z Found the game (CN · Official · Last used): D:\SilverPalaceGames\Silver Palace; launcher: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 找到游戏（国服 · 官方 · 上次使用）：D:\SilverPalaceGames\Silver Palace；启动器：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-21T09:15:06.450Z Found the game (CN · Bilibili · Launcher record): E:\SilverPalaceLauncherBilibili\Game\Silver Palace BiliBili; launcher: E:\SilverPalaceLauncherBilibili\Launcher.exe | 找到游戏（国服 · B服 · 官方启动器记录）：E:\SilverPalaceLauncherBilibili\Game\Silver Palace BiliBili；启动器：E:\SilverPalaceLauncherBilibili\Launcher.exe
+2026-12-21T09:15:06.450Z Found the game (CN · TapTap · Launcher record): D:\TapTap\PC Games\754910\taptap\Game\Silver Palace Tap; launcher: D:\TapTap\PC Games\754910\taptap\Launcher.exe | 找到游戏（国服 · TapTap · 官方启动器记录）：D:\TapTap\PC Games\754910\taptap\Game\Silver Palace Tap；启动器：D:\TapTap\PC Games\754910\taptap\Launcher.exe
+2026-12-21T09:44:24.251Z Opened the official launcher; press Play there: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 已打开官方启动器，请在启动器里点「开始游戏」：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-21T10:12:53.056Z Game (CN · Official · Last used): D:\SilverPalaceGames\Silver Palace\SilverPalaceClient.exe | 游戏位置（国服 · 官方 · 上次使用）：D:\SilverPalaceGames\Silver Palace\SilverPalaceClient.exe
+2026-12-21T10:12:53.056Z Official launcher: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 官方启动器：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-21T10:12:53.069Z started 1.7.5 toolbox=D:\work\SilverPalaceToolbox\silver packaged=true
+2026-12-21T20:08:59.691Z Game (CN · Official · Last used): D:\SilverPalaceGames\Silver Palace\SilverPalaceClient.exe | 游戏位置（国服 · 官方 · 上次使用）：D:\SilverPalaceGames\Silver Palace\SilverPalaceClient.exe
+2026-12-21T20:08:59.691Z Official launcher: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 官方启动器：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-21T20:08:59.707Z started 1.7.5 toolbox=D:\work\SilverPalaceToolbox\silver packaged=true
+2026-12-21T22:28:45.830Z Game (CN · Official · Last used): D:\SilverPalaceGames\Silver Palace\SilverPalaceClient.exe | 游戏位置（国服 · 官方 · 上次使用）：D:\SilverPalaceGames\Silver Palace\SilverPalaceClient.exe
+2026-12-21T22:28:45.830Z Official launcher: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 官方启动器：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-21T22:28:45.833Z started 1.7.5 toolbox=D:\work\SilverPalaceToolbox\silver packaged=true
+2026-12-21T22:29:29.615Z Game (CN · Official · Last used): D:\SilverPalaceGames\Silver Palace\SilverPalaceClient.exe | 游戏位置（国服 · 官方 · 上次使用）：D:\SilverPalaceGames\Silver Palace\SilverPalaceClient.exe
+2026-12-21T22:29:29.615Z Official launcher: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 官方启动器：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-21T22:29:29.619Z started 1.7.6 toolbox=D:\work\SilverPalaceToolbox\silver packaged=true
+2026-12-22T11:36:31.366Z Game (CN · Official · Last used): D:\SilverPalaceGames\Silver Palace\SilverPalaceClient.exe | 游戏位置（国服 · 官方 · 上次使用）：D:\SilverPalaceGames\Silver Palace\SilverPalaceClient.exe
+2026-12-22T11:36:31.366Z Official launcher: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 官方启动器：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-22T11:36:31.379Z started 1.7.6 toolbox=D:\work\SilverPalaceToolbox\silver packaged=true
+2026-12-22T11:38:53.279Z Opened the official launcher; press Play there: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 已打开官方启动器，请在启动器里点「开始游戏」：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-22T12:17:10.626Z Opened the official launcher; press Play there: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 已打开官方启动器，请在启动器里点「开始游戏」：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-22T15:15:10.990Z Official launcher: C:\Program Files\SilverPalaceLauncherCN\Launcher.exe | 官方启动器：C:\Program Files\SilverPalaceLauncherCN\Launcher.exe
+2026-12-22T15:15:10.989Z Game (CN · Official · Last used): D:\SilverPalaceGames\Silver Palace\SilverPalaceClient.exe | 游戏位置（国服 · 官方 · 上次使用）：D:\SilverPalaceGames\Silver Palace\SilverPalaceClient.exe
+2026-12-22T15:15:11.011Z started 1.7.6 toolbox=D:\work\SilverPalaceToolbox\silver packaged=true

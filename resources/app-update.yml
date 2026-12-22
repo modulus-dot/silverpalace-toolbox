@@ -1,0 +1,4 @@
+owner: modulus-dot
+repo: azur-toolbox
+provider: github
+updaterCacheDirName: azur-frame-toolbox-updater
