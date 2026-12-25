@@ -1,14 +1,14 @@
 **English** | [简体中文](README.zh-CN.md)
 
-# Silver Palace Graphics Toolbox v1.7.6
+# Silver Palace Graphics Toolbox v1.7.7
 
 Preview ReShade filters and switch visual presets in Silver Palace. Install PAKs from the Workshop and organize Mods by character or function.
 
-[Release notes and SHA-256](https://github.com/modulus-dot/silverpalace-toolbox/releases/tag/v1.7.6) · [Download page](https://dl.modulus.top/releases/silverpalace-toolbox/1.7.6/index.html) · [Quark mirror](https://pan.quark.cn/s/5f88f036f9ed)
+[Release notes and SHA-256](https://github.com/modulus-dot/silverpalace-toolbox/releases/tag/v1.7.7) · [Download page](https://dl.modulus.top/releases/silverpalace-toolbox/1.7.7/index.html) · [Quark mirror](https://pan.quark.cn/s/5f88f036f9ed)
 
 ## Download and install
 
-[Download v1.7.6 Core · Windows x64 · 149.0 MiB](https://github.com/modulus-dot/silverpalace-toolbox/releases/download/v1.7.6/SilverPalaceToolbox-1.7.6-Setup-x64.exe)
+[Download v1.7.7 Core · Windows x64 · 149.1 MiB](https://github.com/modulus-dot/silverpalace-toolbox/releases/download/v1.7.7/SilverPalaceToolbox-1.7.7-Setup-x64.exe)
 
 This release provides one core installer for all GPUs. Download an optional quality pack from **Software Updates**. Existing quality packs are kept.
 
@@ -16,7 +16,13 @@ On 1.7.x, check for updates under **Software Updates**. **Standalone versions 1.
 
 Run the `.exe` installer above. GitHub’s automatic ZIP archives do not include the current installer.
 
-## Mod overlay and hot reload beta in 1.7.6
+## Automated card games, coffee making and Mod switching fixes in 1.7.7
+
+Install Lite under Task Assistant or Software Updates to run Scarlet Gambit, Coffee workshop and daily tasks in the background. This beta requires Simplified Chinese and 1920 × 1080 without black bars. Turn off filters and keep the game window open and unminimized. Hold F10 to stop. Coffee auto-claim spends 20 travel points per round. Check the game rules first. Automated input can cause misclicks and account penalties.
+
+After updating, exit the game and launch it once from the toolbox to repair Mod loading.
+
+## Mod overlay and hot reload beta
 
 **Before your first hot reload session, enable at least one appearance Mod and enter the game with it from the toolbox.** Hot reload is on by default. To turn it off, close the game and open **Mods → Launch & settings**. You can still select regular Mods before launch.
 

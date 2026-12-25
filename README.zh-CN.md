@@ -1,14 +1,14 @@
 [English](README.md) | **简体中文**
 
-# 白银之城画面工具箱 v1.7.6
+# 白银之城画面工具箱 v1.7.7
 
 在《白银之城》中预览 ReShade 滤镜、切换画面预设，从创意工坊安装 PAK，按角色或功能管理 Mod。
 
-[1.7.6 更新公告与 SHA-256](https://github.com/modulus-dot/silverpalace-toolbox/releases/tag/v1.7.6) · [下载页](https://dl.modulus.top/releases/silverpalace-toolbox/1.7.6/index.html) · [夸克网盘](https://pan.quark.cn/s/5f88f036f9ed)
+[1.7.7 更新公告与 SHA-256](https://github.com/modulus-dot/silverpalace-toolbox/releases/tag/v1.7.7) · [下载页](https://dl.modulus.top/releases/silverpalace-toolbox/1.7.7/index.html) · [夸克网盘](https://pan.quark.cn/s/5f88f036f9ed)
 
 ## 下载安装
 
-[下载 v1.7.6 核心版 · Windows x64 · 149.0 MiB](https://github.com/modulus-dot/silverpalace-toolbox/releases/download/v1.7.6/SilverPalaceToolbox-1.7.6-Setup-x64.exe)
+[下载 v1.7.7 核心版 · Windows x64 · 149.1 MiB](https://github.com/modulus-dot/silverpalace-toolbox/releases/download/v1.7.7/SilverPalaceToolbox-1.7.7-Setup-x64.exe)
 
 本次仅提供通用核心版，不含画质包。需要画质增强时，可在「软件更新」中按显卡下载。已有画质包会保留。
 
@@ -16,7 +16,13 @@
 
 请运行上方的 `.exe` 安装包。GitHub 自动生成的 ZIP 压缩包无法安装新版工具箱。
 
-## 1.7.6 局内换装与热重载内测
+## 1.7.7 白银之城自动打牌做咖啡与mod切换修复
+
+在「任务助手」或「软件更新」安装精简版，即可在后台运行红藤秘弈、咖啡工坊和一键日常。内测要求简体中文、1920 × 1080 无黑边，关闭画面滤镜并保持游戏窗口未最小化。按住 F10 停止。咖啡自动领奖每局消耗 20 点行程。自动操作可能误点或导致账号处罚，请先核对游戏规则。
+
+更新后请退出游戏，从工具箱重新启动一次以修复 Mod 加载。
+
+## 局内换装与热重载内测
 
 **首次使用热重载时，先启用至少一个外观 Mod，再从工具箱带着它进入游戏。** 热重载默认开启。需要关闭时，请退出游戏，在「Mod 管理 → Mod 启动与设置」中关闭。普通 Mod 仍可在启动前选择。
 
